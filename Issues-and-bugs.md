@@ -1,5 +1,3 @@
-Issues and bugs
-===============
 
 If you found a bug or having trouble with this package, you can write to help@octave.org (which is the mailing list for both octave and octave-forge). Please provide the following information:
 
