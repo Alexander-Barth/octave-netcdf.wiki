@@ -128,3 +128,5 @@ export LD_LIBRARY_PATH=/path/to/netcdf/lib/:$LD_LIBRARY_PATH
 
 By using the library NetCDF from your package manager (which installs in "standard" location), all these troubles would disappear.
 
+
+
