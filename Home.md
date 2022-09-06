@@ -1,11 +1,11 @@
-This package aims to implement the netcdf interface of MATLAB in GNU Octave. It is an alternative to the deprecated octcdf toolbox.
+This package aims to implement the netcdf interface of MATLAB in GNU Octave. It is an alternative to the deprecated `octcdf` toolbox.
 
-For new code, it is recommended to use this package instead of octcdf. If you want use to a even more high-level and object-oriented interface, I would suggest you to use the package [ncArray](http://octave.sourceforge.net/ncarray/) (which works with both the octcdf and netcdf package in octave as well as with matlab).
+For new code, it is recommended to use this package instead of `octcdf`. If you want use to a even more high-level and object-oriented interface, I would suggest you to use the package [ncArray](http://octave.sourceforge.net/ncarray/) (which works with both the `octcdf` and `netcdf` package in octave as well as with matlab).
 
 Requirements
 ============
 
-Your should have the netcdf 4.1 library (or later) installed (including development headers) and the nc-config script in your path. This function should return the complete path of nc-config:
+Your should have the netcdf 4.1 library (or later) installed (including development headers) and the `nc-config` script in your path. This function should return the complete path of `nc-config`:
 
 ```
 which nc-config
@@ -17,7 +17,7 @@ If this is not the case, then you have to install netcdf 4 (preferably using you
 sudo apt-get install libnetcdf-dev
 ```
 
-If NetCDF is installed in a non-standard location, you must set the variables PATH and LD\_LIBRARY\_PATH. If you compile netCDF from source, be aware that:
+If NetCDF is installed in a non-standard location, you must set the variables `PATH` and `LD\_LIBRARY\_PATH`. If you compile netCDF from source, be aware that:
 
 -   octave-netcdf requires netcdf4 features. Therefore do not use the option --disable-netcdf4 when configuring netCDF and make sure that you have the HDF5 libraries installed. For example under Debian/Ubuntu you can install HDF5 using the following command:
 
@@ -25,18 +25,18 @@ If NetCDF is installed in a non-standard location, you must set the variables PA
 sudo apt-get install libhdf5-dev
 ```
 
--   if you are only building static libraries, you must use the configure option --with-pic on an AMD/Intel 64-bit processor.
+-   if you are only building static libraries, you must use the configure option `--with-pic` on an AMD/Intel 64-bit processor.
 
 Installation
 ============
 
-Fedora users can simply install the octave-netcdf package using their package manager:
+Fedora users can simply install the `octave-netcdf` package using their package manager:
 
 ```
 dnf install octave-netcdf
 ```
 
-Check your software repos if octave-netcdf is not already included.
+Check your software repos if `octave-netcdf` is not already included.
 
 Otherwise, inside octave, you can download and install the package by issuing:
 
